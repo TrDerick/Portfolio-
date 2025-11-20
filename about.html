@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - Derick Kuria</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/echarts/5.4.3/echarts.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .glass-nav { backdrop-filter: blur(10px); background: rgba(255, 255, 255, 0.9); }
+        .skill-card { transition: all 0.3s ease; }
+        .skill-card:hover { transform: translateY(-5px); box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+        .timeline-item { position: relative; }
+        .timeline-item::before { content: ''; position: absolute; left: -8px; top: 8px; width: 16px; height: 16px; background: #2563eb; border-radius: 50%; }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-blue-50 min-h-screen">
+    <!-- Navigation -->
+    <nav class="glass-nav fixed top-0 left-0 right-0 z-50 px-6 py-4">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <div class="text-xl font-bold text-slate-800">Derick Kuria</div>
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="text-slate-600 hover:text-blue-600 transition-colors">Home</a>
+                <a href="about.html" class="text-blue-600 font-medium hover:text-blue-800 transition-colors">About</a>
+                <a href="projects.html" class="text-slate-600 hover:text-blue-600 transition-colors">Projects</a>
+                <a href="contact.html" class="text-slate-600 hover:text-blue-600 transition-colors">Contact</a>
+            </div>
+            <button class="md:hidden text-slate-600" id="mobile-menu-btn">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="md:hidden hidden mt-4 pb-4" id="mobile-menu">
+            <a href="index.html" class="block py-2 text-slate-600">Home</a>
+            <a href="about.html" class="block py-2 text-blue-600 font-medium">About</a>
+            <a href="projects.html" class="block py-2 text-slate-600">Projects</a>
+            <a href="contact.html" class="block py-2 text-slate-600">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-24 pb-12 px-6">
+        <div class="max-w-6xl mx-auto text-center">
+            <h1 class="text-4xl lg:text-5xl font-bold text-slate-800 mb-6">About Me</h1>
+            <p class="text-xl text-slate-600 max-w-3xl mx-auto">
+                Passionate about combining technology, education, and sustainable agriculture to create meaningful impact in communities
+            </p>
+        </div>
+    </section>
+
+    <!-- Personal Introduction -->
+    <section class="py-12 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl font-bold text-slate-800 mb-6">My Journey</h2>
+                    <div class="space-y-4 text-slate-600 leading-relaxed">
+                        <p>
+                            I am Derick Kuria, an enthusiastic IT and Education professional with a unique blend of technical skills 
+                            and teaching expertise. My passion lies at the intersection of technology, education, agriculture innovations, 
+                            and community development.
+                        </p>
+                        <p>
+                            With a Bachelor of Education (Science) in Mathematics and Computer Studies from Kirinyaga University, 
+                            I bring both theoretical knowledge and practical experience to every project I undertake.
+                        </p>
+                        <p>
+                            My approach focuses on using practical projects and digital tools to solve real-world problems, 
+                            whether in the classroom, in agricultural settings, or in community development initiatives.
+                        </p>
+                        <p>
+                            Through my beekeeping project, I've demonstrated how IT skills can be effectively applied to 
+                            sustainable agriculture, creating solutions that benefit both the environment and local communities.
+                        </p>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="bg-white p-8 rounded-2xl shadow-xl">
+                        <div class="text-center mb-6">
+                            <div class="w-24 h-24 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <span class="text-blue-600 text-4xl">👨‍💼</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-slate-800">Derick Kuria</h3>
+                            <p class="text-blue-600 font-medium">IT & Education Professional</p>
+                        </div>
+                        <div class="space-y-3">
+                            <div class="flex items-center">
+                                <span class="text-slate-500 mr-3">📧</span>
+                                <span class="text-slate-700">derickkuria9@gmail.com</span>
+                            </div>
+                            <div class="flex items-center">
+                                <span class="text-slate-500 mr-3">📞</span>
+                                <span class="text-slate-700">0717 322715</span>
+                            </div>
+                            <div class="flex items-center">
+                                <span class="text-slate-500 mr-3">🎓</span>
+                                <span class="text-slate-700">Kirinyaga University</span>
+                            </div>
+                            <div class="flex items-center">
+                                <span class="text-slate-500 mr-3">📍</span>
+                                <span class="text-slate-700">Kenya</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Dashboard -->
+    <section class="py-16 px-6 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-slate-800 mb-4">Skills & Expertise</h2>
+                <p class="text-slate-600 max-w-2xl mx-auto">A comprehensive overview of my technical and professional capabilities</p>
+            </div>
+            
+            <!-- Skills Chart -->
+            <div class="bg-slate-50 p-8 rounded-2xl shadow-lg mb-12">
+                <h3 class="text-xl font-semibold text-slate-800 mb-6 text-center">Skills Proficiency Overview</h3>
+                <div id="skills-chart" style="height: 400px;"></div>
+            </div>
+
+            <!-- Detailed Skills -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="skill-card bg-gradient-to-br from-blue-50 to-indigo-50 p-6 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-blue-500 rounded-lg flex items-center justify-center mr-4">
+                            <span class="text-white text-xl">💻</span>
+                        </div>
+                        <h3 class="text-lg font-semibold text-slate-800">Web Technologies</h3>
+                    </div>
+                    <div class="space-y-2">
+                        <div class="flex justify-between items-center">
+                            <span class="text-slate-600">HTML</span>
+                            <span class="text-blue-600 font-medium">90%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2">
+                            <div class="bg-blue-500 h-2 rounded-full" style="width: 90%"></div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-slate-600">CSS</span>
+                            <span class="text-blue-600 font-medium">85%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2">
+                            <div class="bg-blue-500 h-2 rounded-full" style="width: 85%"></div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-slate-600">Responsive Design</span>
+                            <span class="text-blue-600 font-medium">80%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2">
+                            <div class="bg-blue-500 h-2 rounded-full" style="width: 80%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-card bg-gradient-to-br from-green-50 to-emerald-50 p-6 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-green-500 rounded-lg flex items-center justify-center mr-4">
+                            <span class="text-white text-xl">🎓</span>
+                        </div>
+                        <h3 class="text-lg font-semibold text-slate-800">Teaching & Education</h3>
+                    </div>
+                    <div class="space-y-2">
+                        <div class="flex justify-between items-center">
+                            <span class="text-slate-600">Mathematics</span>
+                            <span class="text-green-600 font-medium">95%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2">
+                            <div class="bg-green-500 h-2 rounded-full" style="width: 95%"></div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-slate-600">Computer Studies</span>
+                            <span class="text-green-600 font-medium">92%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2">
+                            <div class="bg-green-500 h-2 rounded-full" style="width: 92%"></div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-slate-600">Curriculum Development</span>
+                            <span class="text-green-600 font-medium">88%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2">
+                            <div class="bg-green-500 h-2 rounded-full" style="width: 88%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-card bg-gradient-to-br from-amber-50 to-orange-50 p-6 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-amber-500 rounded-lg flex items-center justify-center mr-4">
+                            <span class="text-white text-xl">🔧</span>
+                        </div>
+                        <h3 class="text-lg font-semibold text-slate-800">Problem Solving</h3>
+                    </div>
+                    <div class="space-y-2">
+                        <div class="flex justify-between items-center">
+                            <span class="text-slate-600">Analytical Thinking</span>
+                            <span class="text-amber-600 font-medium">90%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2">
+                            <div class="bg-amber-500 h-2 rounded-full" style="width: 90%"></div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-slate-600">Creative Solutions</span>
+                            <span class="text-amber-600 font-medium">85%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2">
+                            <div class="bg-amber-500 h-2 rounded-full" style="width: 85%"></div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-slate-600">Technical Troubleshooting</span>
+                            <span class="text-amber-600 font-medium">88%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2">
+                            <div class="bg-amber-500 h-2 rounded-full" style="width: 88%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-card bg-gradient-to-br from-purple-50 to-violet-50 p-6 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-purple-500 rounded-lg flex items-center justify-center mr-4">
+                            <span class="text-white text-xl">📊</span>
+                        </div>
+                        <h3 class="text-lg font-semibold text-slate-800">Project Management</h3>
+                    </div>
+                    <div class="space-y-2">
+                        <div class="flex justify-between items-center">
+                            <span class="text-slate-600">Planning & Strategy</span>
+                            <span class="text-purple-600 font-medium">87%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2">
+                            <div class="bg-purple-500 h-2 rounded-full" style="width: 87%"></div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-slate-600">Implementation</span>
+                            <span class="text-purple-600 font-medium">85%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2">
+                            <div class="bg-purple-500 h-2 rounded-full" style="width: 85%"></div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-slate-600">Monitoring & Evaluation</span>
+                            <span class="text-purple-600 font-medium">82%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2">
+                            <div class="bg-purple-500 h-2 rounded-full" style="width: 82%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-card bg-gradient-to-br from-red-50 to-rose-50 p-6 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-red-500 rounded-lg flex items-center justify-center mr-4">
+                            <span class="text-white text-xl">🌱</span>
+                        </div>
+                        <h3 class="text-lg font-semibold text-slate-800">Agriculture Innovation</h3>
+                    </div>
+                    <div class="space-y-2">
+                        <div class="flex justify-between items-center">
+                            <span class="text-slate-600">Beekeeping Expertise</span>
+                            <span class="text-red-600 font-medium">88%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2">
+                            <div class="bg-red-500 h-2 rounded-full" style="width: 88%"></div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-slate-600">Sustainable Practices</span>
+                            <span class="text-red-600 font-medium">85%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2">
+                            <div class="bg-red-500 h-2 rounded-full" style="width: 85%"></div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-slate-600">Environmental Conservation</span>
+                            <span class="text-red-600 font-medium">90%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2">
+                            <div class="bg-red-500 h-2 rounded-full" style="width: 90%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-card bg-gradient-to-br from-indigo-50 to-blue-50 p-6 rounded-xl">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-indigo-500 rounded-lg flex items-center justify-center mr-4">
+                            <span class="text-white text-xl">🤝</span>
+                        </div>
+                        <h3 class="text-lg font-semibold text-slate-800">Communication</h3>
+                    </div>
+                    <div class="space-y-2">
+                        <div class="flex justify-between items-center">
+                            <span class="text-slate-600">Technical Communication</span>
+                            <span class="text-indigo-600 font-medium">89%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2">
+                            <div class="bg-indigo-500 h-2 rounded-full" style="width: 89%"></div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-slate-600">Educational Presentation</span>
+                            <span class="text-indigo-600 font-medium">92%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2">
+                            <div class="bg-indigo-500 h-2 rounded-full" style="width: 92%"></div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-slate-600">Team Collaboration</span>
+                            <span class="text-indigo-600 font-medium">86%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2">
+                            <div class="bg-indigo-500 h-2 rounded-full" style="width: 86%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Journey -->
+    <section class="py-16 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-slate-800 mb-4">Professional Journey</h2>
+                <p class="text-slate-600 max-w-2xl mx-auto">Key milestones in my educational and professional development</p>
+            </div>
+            <div class="relative">
+                <div class="absolute left-4 top-0 bottom-0 w-0.5 bg-blue-200"></div>
+                <div class="space-y-8">
+                    <div class="timeline-item flex items-start">
+                        <div class="ml-12 bg-white p-6 rounded-xl shadow-lg flex-1">
+                            <div class="flex items-center mb-3">
+                                <span class="bg-blue-100 text-blue-600 px-3 py-1 rounded-full text-sm font-medium">2020-2024</span>
+                                <h3 class="text-lg font-semibold text-slate-800 ml-4">Higher Education</h3>
+                            </div>
+                            <p class="text-slate-600">
+                                Bachelor of Education (Science) - Mathematics & Computer Studies at Kirinyaga University. 
+                                Gained comprehensive knowledge in both technical subjects and pedagogical methods.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="timeline-item flex items-start">
+                        <div class="ml-12 bg-white p-6 rounded-xl shadow-lg flex-1">
+                            <div class="flex items-center mb-3">
+                                <span class="bg-green-100 text-green-600 px-3 py-1 rounded-full text-sm font-medium">2023</span>
+                                <h3 class="text-lg font-semibold text-slate-800 ml-4">Teaching Practice</h3>
+                            </div>
+                            <p class="text-slate-600">
+                                Extensive teaching practice in secondary schools, developing practical classroom management skills 
+                                and subject delivery expertise in Mathematics and Computer Studies.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="timeline-item flex items-start">
+                        <div class="ml-12 bg-white p-6 rounded-xl shadow-lg flex-1">
+                            <div class="flex items-center mb-3">
+                                <span class="bg-amber-100 text-amber-600 px-3 py-1 rounded-full text-sm font-medium">2024</span>
+                                <h3 class="text-lg font-semibold text-slate-800 ml-4">Beekeeping Project</h3>
+                            </div>
+                            <p class="text-slate-600">
+                                Successfully planned, implemented, and monitored a functional beekeeping system. 
+                                This project showcases the practical application of IT skills in sustainable agriculture.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="timeline-item flex items-start">
+                        <div class="ml-12 bg-gradient-to-r from-blue-50 to-indigo-50 p-6 rounded-xl shadow-lg flex-1">
+                            <div class="flex items-center mb-3">
+                                <span class="bg-purple-100 text-purple-600 px-3 py-1 rounded-full text-sm font-medium">Future</span>
+                                <h3 class="text-lg font-semibold text-slate-800 ml-4">Professional Growth</h3>
+                            </div>
+                            <p class="text-slate-600">
+                                Continuing to develop expertise in computer science and teaching while creating impactful 
+                                solutions that bridge technology, education, and sustainable development.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values & Mission -->
+    <section class="py-16 px-6 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-slate-800 mb-4">Values & Mission</h2>
+                <p class="text-slate-600 max-w-2xl mx-auto">The principles that guide my professional journey</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-blue-600 text-2xl">🎯</span>
+                    </div>
+                    <h3 class="text-lg font-semibold text-slate-800 mb-2">Excellence</h3>
+                    <p class="text-slate-600">Striving for the highest standards in every project and educational endeavor</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-green-600 text-2xl">🌱</span>
+                    </div>
+                    <h3 class="text-lg font-semibold text-slate-800 mb-2">Sustainability</h3>
+                    <p class="text-slate-600">Creating solutions that benefit both people and the environment</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-purple-600 text-2xl">🤝</span>
+                    </div>
+                    <h3 class="text-lg font-semibold text-slate-800 mb-2">Community</h3>
+                    <p class="text-slate-600">Building strong communities through education and shared growth</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-amber-600 text-2xl">💡</span>
+                    </div>
+                    <h3 class="text-lg font-semibold text-slate-800 mb-2">Innovation</h3>
+                    <p class="text-slate-600">Embracing new technologies and approaches to solve real-world problems</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-red-600 text-2xl">📚</span>
+                    </div>
+                    <h3 class="text-lg font-semibold text-slate-800 mb-2">Lifelong Learning</h3>
+                    <p class="text-slate-600">Continuously expanding knowledge and skills in technology and education</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-indigo-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-indigo-600 text-2xl">🌍</span>
+                    </div>
+                    <h3 class="text-lg font-semibold text-slate-800 mb-2">Impact</h3>
+                    <p class="text-slate-600">Creating meaningful change through practical applications of knowledge</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-800 text-white py-12 px-6">
+        <div class="max-w-6xl mx-auto text-center">
+            <div class="mb-6">
+                <h3 class="text-2xl font-bold mb-2">Derick Kuria</h3>
+                <p class="text-slate-300">IT & Education Professional | Agriculture Innovation Enthusiast</p>
+            </div>
+            <div class="flex justify-center space-x-6 mb-6">
+                <a href="mailto:derickkuria9@gmail.com" class="text-slate-300 hover:text-white transition-colors">
+                    📧 derickkuria9@gmail.com
+                </a>
+                <a href="tel:+254717322715" class="text-slate-300 hover:text-white transition-colors">
+                    📞 0717 322715
+                </a>
+            </div>
+            <div class="border-t border-slate-700 pt-6">
+                <p class="text-slate-400">&copy; 2024 Derick Kuria. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Skills Chart
+        const skillsChart = echarts.init(document.getElementById('skills-chart'));
+        const skillsOption = {
+            tooltip: {
+                trigger: 'axis',
+                axisPointer: {
+                    type: 'shadow'
+                }
+            },
+            grid: {
+                left: '3%',
+                right: '4%',
+                bottom: '3%',
+                containLabel: true
+            },
+            xAxis: {
+                type: 'value',
+                boundaryGap: [0, 0.01],
+                max: 100
+            },
+            yAxis: {
+                type: 'category',
+                data: ['Communication', 'Agriculture Innovation', 'Project Management', 'Problem Solving', 'Teaching', 'Web Development']
+            },
+            series: [{
+                name: 'Proficiency',
+                type: 'bar',
+                data: [89, 88, 85, 88, 92, 85],
+                itemStyle: {
+                    color: function(params) {
+                        const colors = ['#6366f1', '#ef4444', '#8b5cf6', '#f59e0b', '#10b981', '#3b82f6'];
+                        return colors[params.dataIndex];
+                    }
+                }
+            }]
+        };
+        skillsChart.setOption(skillsOption);
+
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Responsive chart
+        window.addEventListener('resize', function() {
+            skillsChart.resize();
+        });
+    </script>
+</body>
+</html>
